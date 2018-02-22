@@ -1,4 +1,5 @@
 # How to load these Jupyter Notebooks and data into Google Colaboratory
+(no installation required)
 
 ![Google Colab](https://research.google.com/colaboratory/screenshot.png)
 

@@ -6,7 +6,7 @@ If, for some reason, you cannot install Anaconda in your computer or [mybinder](
 1. Log in to [Google Colab](https://colab.research.google.com) using your Gmail account and Google Chrome
 2. Use the following link to [get access to the Notebooks](https://drive.google.com/drive/folders/1ZyQJtm_DCh0EJRF-7ted5Xi5hHWFxCi9?usp=sharing)
 3. Click on the Notebook you want to open and choose "Open with Colaboratory"
-4. If instead of sharing the session you want to make work with your own notebooks, download or make a copy into your Google Drive
+4. If instead of sharing the session you want to make work with your own notebooks, download and make a copy into your own Google Drive
 
 ![Google Colab](https://research.google.com/colaboratory/screenshot.png)
 
